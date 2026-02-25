@@ -29,10 +29,30 @@
         top: 50%;
         left: 50%;
         transform: translate(-50%, -50%);
+        padding:0
         ">
-            <h1 style="margin: 8px">Welcome to my OS!</h1>
-            <h2>Introduction</h2>
-            <p>I'm Yunho Park, student in South Korea who likes programming and cybersecurity.</p>
+            <div
+            id="welcomeheader"
+            style="
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: move;
+            background-color: rgba(128, 128, 128, 1)
+            color: #000
+            ">
+                <p style="
+                margin: 4px;
+                ">
+                    Welcome
+                </p>
+            </div>
+            <div>
+                <h1 style="margin: 8px">Welcome to my OS!</h1>
+                <h2>Introduction</h2>
+                <p>I'm Yunho Park, student in South Korea who likes programming and cybersecurity.</p>
+            </div>
         </div>
         <script src="script.js"></script>
     </body>
